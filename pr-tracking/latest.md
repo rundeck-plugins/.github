@@ -1,4 +1,4 @@
-# PR Report - 2026-11-29
+# PR Report - 2026-11-30
 
 ## Summary
 
@@ -29,18 +29,46 @@
 | [rundeck-plugin-examples](https://github.com/rundeck-plugins/rundeck-plugin-examples/pulls) | 3 | [0](https://github.com/rundeck-plugins/rundeck-plugin-examples/issues) | **3** |
 | [salt-step](https://github.com/rundeck-plugins/salt-step/pulls) | 1 | [0](https://github.com/rundeck-plugins/salt-step/issues) | **1** |
 | [slack-incoming-webhook-plugin](https://github.com/rundeck-plugins/slack-incoming-webhook-plugin/pulls) | 2 | [0](https://github.com/rundeck-plugins/slack-incoming-webhook-plugin/issues) | **1** |
-| [sshj-plugin](https://github.com/rundeck-plugins/sshj-plugin/pulls) | 7 | [0](https://github.com/rundeck-plugins/sshj-plugin/issues) | **6** |
+| [sshj-plugin](https://github.com/rundeck-plugins/sshj-plugin/pulls) | 8 | [0](https://github.com/rundeck-plugins/sshj-plugin/issues) | **7** |
 | [yaml-text-source](https://github.com/rundeck-plugins/yaml-text-source/pulls) | 3 | [0](https://github.com/rundeck-plugins/yaml-text-source/issues) | **2** |
 
-**Total Open PRs:** 95 across 27 repositories
+**Total Open PRs:** 96 across 27 repositories
 **Total Open Issues:** 11 across 5 repositories
-**PRs Needing Attention:** 71
+**PRs Needing Attention:** 72
 
 ---
 
 ## PRs Needing Attention
 
 PRs where community has most recent activity (comment or commit):
+
+- **sshj-plugin #199**: [RUN-0000] Update dependency @types/node to v24.19.4
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/199
+
+- **sshj-plugin #198**: [RUN-0000] Update docker images (ci)
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/198
+
+- **sshj-plugin #197**: [RUN-0000] Update Gradle to v8.14.7
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/197
+
+- **sshj-plugin #196**: [RUN-0000] Update dependency axios to v1.21.1
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/196
+
+- **sshj-plugin #195**: [RUN-0000] Update dependency follow-redirects to v1.16.3
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/195
+
+- **sshj-plugin #194**: [RUN-0000] Update dependency org.apache.commons:commons-lang3 to v3.22.0
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/194
+
+- **sshj-plugin #191**: Cleanup ssh client connections on copy fails
+  - Last activity: opened by @sideshowcecil
+  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/191
 
 - **.github #27**: Update actions/setup-java action to v6.3.0
   - Last activity: opened by @app/renovate
@@ -165,30 +193,6 @@ PRs where community has most recent activity (comment or commit):
 - **attribute-match-node-enhancer #67**: [RUN-0000] Update dependency org.apache.commons:commons-lang3 to v3.22.0
   - Last activity: opened by @app/renovate
   - Link: https://github.com/rundeck-plugins/attribute-match-node-enhancer/pull/67
-
-- **sshj-plugin #198**: [RUN-0000] Update docker images (ci)
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/198
-
-- **sshj-plugin #197**: [RUN-0000] Update Gradle to v8.14.7
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/197
-
-- **sshj-plugin #196**: [RUN-0000] Update dependency axios to v1.21.1
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/196
-
-- **sshj-plugin #195**: [RUN-0000] Update dependency follow-redirects to v1.16.3
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/195
-
-- **sshj-plugin #194**: [RUN-0000] Update dependency org.apache.commons:commons-lang3 to v3.22.0
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/194
-
-- **sshj-plugin #191**: Cleanup ssh client connections on copy fails
-  - Last activity: opened by @sideshowcecil
-  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/191
 
 - **rundeck-azure-storage-plugin #31**: [RUN-0000] Update plugin pl.allegro.tech.build.axion-release to v1.21.5
   - Last activity: opened by @app/renovate
