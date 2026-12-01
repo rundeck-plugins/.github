@@ -1,4 +1,4 @@
-# PR Report - 2026-11-30
+# PR Report - 2026-12-01
 
 ## Summary
 
@@ -42,6 +42,10 @@
 
 PRs where community has most recent activity (comment or commit):
 
+- **.github #27**: Update actions/setup-java action to v6.3.0
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/.github/pull/27
+
 - **sshj-plugin #199**: [RUN-0000] Update dependency @types/node to v24.19.4
   - Last activity: opened by @app/renovate
   - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/199
@@ -69,10 +73,6 @@ PRs where community has most recent activity (comment or commit):
 - **sshj-plugin #191**: Cleanup ssh client connections on copy fails
   - Last activity: opened by @sideshowcecil
   - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/191
-
-- **.github #27**: Update actions/setup-java action to v6.3.0
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/.github/pull/27
 
 - **rundeck-azure-plugin #104**: [RUN-0000] Update Gradle to v8.14.7
   - Last activity: opened by @app/renovate
@@ -339,10 +339,10 @@ Plugins tagged `versioned-plugins` with commits on their default branch beyond t
 
 | Repository | Latest Release | Commits Ahead | Status |
 |------------|-----------------|----------------|--------|
+| ansible-plugin | 5.1.4 | 0 | OK |
 | kubernetes | 3.0.7 | 0 | OK |
 | slack-incoming-webhook-plugin | 2.0.5 | 0 | OK |
 | rundeck-ec2-nodes-plugin | 2.1.4 | 0 | OK |
-| ansible-plugin | 5.1.4 | 0 | OK |
 | sshj-plugin | 1.0.11 | 0 | OK |
 | vault-storage | 2.0.7 | 0 | OK |
 | aws-s3-model-source | 2.0.6 | 0 | OK |
