@@ -1,4 +1,4 @@
-# PR Report - 2026-12-02
+# PR Report - 2026-12-03
 
 ## Summary
 
@@ -41,6 +41,14 @@
 ## PRs Needing Attention
 
 PRs where community has most recent activity (comment or commit):
+
+- **rundeck-s3-log-plugin #98**: [RUN-5146] Restore S3-compatible log uploads
+  - Last activity: reviewed by @elquimeras
+  - Link: https://github.com/rundeck-plugins/rundeck-s3-log-plugin/pull/98
+
+- **rundeck-s3-log-plugin #97**: [RUN-0000] Update Gradle to v8.14.7
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/rundeck-s3-log-plugin/pull/97
 
 - **.github #27**: Update actions/setup-java action to v6.3.0
   - Last activity: opened by @app/renovate
@@ -101,14 +109,6 @@ PRs where community has most recent activity (comment or commit):
 - **slack-incoming-webhook-plugin #91**: [RUN-0000] Update Gradle to v8.14.7
   - Last activity: opened by @app/renovate
   - Link: https://github.com/rundeck-plugins/slack-incoming-webhook-plugin/pull/91
-
-- **rundeck-s3-log-plugin #98**: [RUN-5146] Restore S3-compatible log uploads
-  - Last activity: reviewed by @elquimeras
-  - Link: https://github.com/rundeck-plugins/rundeck-s3-log-plugin/pull/98
-
-- **rundeck-s3-log-plugin #97**: [RUN-0000] Update Gradle to v8.14.7
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/rundeck-s3-log-plugin/pull/97
 
 - **vault-storage #142**: Stop calling lookup-self before every Vault read
   - Last activity: reviewed by @skywalkw3r
