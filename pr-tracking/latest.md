@@ -1,4 +1,4 @@
-# PR Report - 2026-12-04
+# PR Report - 2026-12-05
 
 ## Summary
 
@@ -9,7 +9,6 @@
 | [git-plugin](https://github.com/rundeck-plugins/git-plugin/pulls) | 1 | [1](https://github.com/rundeck-plugins/git-plugin/issues) | **1** |
 | [py-winrm-plugin](https://github.com/rundeck-plugins/py-winrm-plugin/pulls) | 6 | [1](https://github.com/rundeck-plugins/py-winrm-plugin/issues) | **5** |
 | [rundeck-s3-log-plugin](https://github.com/rundeck-plugins/rundeck-s3-log-plugin/pulls) | 3 | [1](https://github.com/rundeck-plugins/rundeck-s3-log-plugin/issues) | **2** |
-| [.github](https://github.com/rundeck-plugins/.github/pulls) | 1 | [0](https://github.com/rundeck-plugins/.github/issues) | **1** |
 | [ansible-plugin](https://github.com/rundeck-plugins/ansible-plugin/pulls) | 2 | [0](https://github.com/rundeck-plugins/ansible-plugin/issues) | **1** |
 | [attribute-match-node-enhancer](https://github.com/rundeck-plugins/attribute-match-node-enhancer/pulls) | 3 | [0](https://github.com/rundeck-plugins/attribute-match-node-enhancer/issues) | **2** |
 | [aws-s3-model-source](https://github.com/rundeck-plugins/aws-s3-model-source/pulls) | 4 | [0](https://github.com/rundeck-plugins/aws-s3-model-source/issues) | **3** |
@@ -29,30 +28,18 @@
 | [rundeck-plugin-examples](https://github.com/rundeck-plugins/rundeck-plugin-examples/pulls) | 3 | [0](https://github.com/rundeck-plugins/rundeck-plugin-examples/issues) | **3** |
 | [salt-step](https://github.com/rundeck-plugins/salt-step/pulls) | 1 | [0](https://github.com/rundeck-plugins/salt-step/issues) | **1** |
 | [slack-incoming-webhook-plugin](https://github.com/rundeck-plugins/slack-incoming-webhook-plugin/pulls) | 2 | [0](https://github.com/rundeck-plugins/slack-incoming-webhook-plugin/issues) | **1** |
-| [sshj-plugin](https://github.com/rundeck-plugins/sshj-plugin/pulls) | 8 | [0](https://github.com/rundeck-plugins/sshj-plugin/issues) | **7** |
+| [sshj-plugin](https://github.com/rundeck-plugins/sshj-plugin/pulls) | 7 | [0](https://github.com/rundeck-plugins/sshj-plugin/issues) | **6** |
 | [yaml-text-source](https://github.com/rundeck-plugins/yaml-text-source/pulls) | 3 | [0](https://github.com/rundeck-plugins/yaml-text-source/issues) | **2** |
 
-**Total Open PRs:** 96 across 27 repositories
+**Total Open PRs:** 94 across 26 repositories
 **Total Open Issues:** 11 across 5 repositories
-**PRs Needing Attention:** 72
+**PRs Needing Attention:** 70
 
 ---
 
 ## PRs Needing Attention
 
 PRs where community has most recent activity (comment or commit):
-
-- **.github #27**: Update actions/setup-java action to v6.3.0
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/.github/pull/27
-
-- **rundeck-s3-log-plugin #98**: [RUN-5146] Restore S3-compatible log uploads
-  - Last activity: reviewed by @elquimeras
-  - Link: https://github.com/rundeck-plugins/rundeck-s3-log-plugin/pull/98
-
-- **rundeck-s3-log-plugin #97**: [RUN-0000] Update Gradle to v8.14.7
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/rundeck-s3-log-plugin/pull/97
 
 - **sshj-plugin #199**: [RUN-0000] Update dependency @types/node to v24.19.4
   - Last activity: opened by @app/renovate
@@ -66,10 +53,6 @@ PRs where community has most recent activity (comment or commit):
   - Last activity: opened by @app/renovate
   - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/197
 
-- **sshj-plugin #196**: [RUN-0000] Update dependency axios to v1.21.1
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/196
-
 - **sshj-plugin #195**: [RUN-0000] Update dependency follow-redirects to v1.16.3
   - Last activity: opened by @app/renovate
   - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/195
@@ -81,6 +64,14 @@ PRs where community has most recent activity (comment or commit):
 - **sshj-plugin #191**: Cleanup ssh client connections on copy fails
   - Last activity: opened by @sideshowcecil
   - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/191
+
+- **rundeck-s3-log-plugin #98**: [RUN-5146] Restore S3-compatible log uploads
+  - Last activity: reviewed by @elquimeras
+  - Link: https://github.com/rundeck-plugins/rundeck-s3-log-plugin/pull/98
+
+- **rundeck-s3-log-plugin #97**: [RUN-0000] Update Gradle to v8.14.7
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/rundeck-s3-log-plugin/pull/97
 
 - **rundeck-azure-plugin #104**: [RUN-0000] Update Gradle to v8.14.7
   - Last activity: opened by @app/renovate
@@ -339,11 +330,11 @@ Plugins tagged `versioned-plugins` with commits on their default branch beyond t
 
 | Repository | Latest Release | Commits Ahead | Status |
 |------------|-----------------|----------------|--------|
+| [sshj-plugin](https://github.com/rundeck-plugins/sshj-plugin/compare/1.0.11...main) | 1.0.11 | 2 | **NEEDS RELEASE** |
 | ansible-plugin | 5.1.4 | 0 | OK |
 | kubernetes | 3.0.7 | 0 | OK |
 | slack-incoming-webhook-plugin | 2.0.5 | 0 | OK |
 | rundeck-ec2-nodes-plugin | 2.1.4 | 0 | OK |
-| sshj-plugin | 1.0.11 | 0 | OK |
 | vault-storage | 2.0.7 | 0 | OK |
 | aws-s3-model-source | 2.0.6 | 0 | OK |
 | py-winrm-plugin | 3.3.1 | 0 | OK |
@@ -365,4 +356,4 @@ Plugins tagged `versioned-plugins` with commits on their default branch beyond t
 | puppet-apply-step | 3.0.3 | 0 | OK |
 | openssh-node-execution | 3.0.3 | 0 | OK |
 
-**Plugins needing a release:** 0 ; **Unknown:** 0
+**Plugins needing a release:** 1 ; **Unknown:** 0
