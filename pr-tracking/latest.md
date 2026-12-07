@@ -1,4 +1,4 @@
-# PR Report - 2026-12-06
+# PR Report - 2026-12-07
 
 ## Summary
 
@@ -28,18 +28,22 @@
 | [rundeck-plugin-examples](https://github.com/rundeck-plugins/rundeck-plugin-examples/pulls) | 3 | [0](https://github.com/rundeck-plugins/rundeck-plugin-examples/issues) | **3** |
 | [salt-step](https://github.com/rundeck-plugins/salt-step/pulls) | 1 | [0](https://github.com/rundeck-plugins/salt-step/issues) | **1** |
 | [slack-incoming-webhook-plugin](https://github.com/rundeck-plugins/slack-incoming-webhook-plugin/pulls) | 2 | [0](https://github.com/rundeck-plugins/slack-incoming-webhook-plugin/issues) | **1** |
-| [sshj-plugin](https://github.com/rundeck-plugins/sshj-plugin/pulls) | 7 | [0](https://github.com/rundeck-plugins/sshj-plugin/issues) | **6** |
+| [sshj-plugin](https://github.com/rundeck-plugins/sshj-plugin/pulls) | 8 | [0](https://github.com/rundeck-plugins/sshj-plugin/issues) | **7** |
 | [yaml-text-source](https://github.com/rundeck-plugins/yaml-text-source/pulls) | 3 | [0](https://github.com/rundeck-plugins/yaml-text-source/issues) | **2** |
 
-**Total Open PRs:** 94 across 26 repositories
+**Total Open PRs:** 95 across 26 repositories
 **Total Open Issues:** 11 across 5 repositories
-**PRs Needing Attention:** 70
+**PRs Needing Attention:** 71
 
 ---
 
 ## PRs Needing Attention
 
 PRs where community has most recent activity (comment or commit):
+
+- **sshj-plugin #200**: [RUN-0000] Update dependency axios to v1.22.0
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/200
 
 - **sshj-plugin #199**: [RUN-0000] Update dependency @types/node to v24.19.4
   - Last activity: opened by @app/renovate
