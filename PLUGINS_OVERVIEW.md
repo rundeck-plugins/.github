@@ -76,5 +76,4 @@ Other active repos in the org (examples, demos, tooling, infra): `awsworkshop`, 
 ## Related docs
 
 - Org engineering guide: [`CLAUDE.md`](CLAUDE.md)
-- Snyk scanning: `snyk-scan-info.md`
 - Rundeck core/architecture (local): `~/Documents/GitHub/rundeckpro/architecture`

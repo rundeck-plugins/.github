@@ -15,7 +15,7 @@ The `rundeck-plugins` org hosts the open-source plugins used by Rundeck. Local d
 
 ```
 rundeck-plugins/            # container folder (NOT a git repo)
-├── .github/                # THIS repo: org-wide infra, agent guides, Snyk workflows
+├── .github/                # THIS repo: org-wide infra, agent guides
 ├── ansible-plugin/         # one clone per plugin repo
 ├── docker/
 ├── kubernetes/
@@ -78,25 +78,16 @@ See [`PLUGINS_OVERVIEW.md`](PLUGINS_OVERVIEW.md) for per-plugin type, coordinate
 ## 7. Branch conventions
 
 - Default branch is `main` for all active repos (standardized; legacy `master` was renamed org-wide).
-- `snyk-weekly` is an automation branch from the shared scanning workflow; it is not a working branch.
 - Feature work uses ticket-prefixed branches (e.g. `RUN-1234-short-desc`).
-- CI triggers should target `main`. The shared Snyk workflow tolerates both `main` and `master`, but new/maintained triggers should use `main`.
+- CI triggers should target `main`.
 
-## 8. Security scanning (Snyk)
-
-Security scanning is centralized in this repo:
-- Reusable workflow: `.github/workflows/snyk-scan-reusable.yml`.
-- Per-repo caller: `snyk-scan.yml` (copied into each repo as `.github/workflows/`), runs on push/PR to `main`/`master`, weekly Monday 06:00 UTC, and `workflow_dispatch`.
-- Monitor (dashboard) runs only on the default branch; feature branches test but do not send data.
-- Setup and troubleshooting: `snyk-scan-info.md`.
-
-## 9. Local environment notes (Forrest's machine)
+## 8. Local environment notes (Forrest's machine)
 
 - `.zshrc` aliases switch between Java 11 and Java 17. Rundeck 6.0 / Grails 7 work needs 17.
 - Java tests that spin up Docker containers must be run by Forrest (keyring auth prompts); the agent cannot run them.
 - Raw Rundeck docs: `~/Documents/GitHub/docs/docs`. Main architecture docs: `~/Documents/GitHub/rundeckpro/architecture` (start with its `README.md`).
 
-## 10. Bulk org operations
+## 9. Bulk org operations
 
 Helper scripts live in `scripts/` in this repo:
 - `org-sync.sh` - sync every clone to its default branch (with a read-only `status` mode).
