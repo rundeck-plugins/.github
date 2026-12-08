@@ -33,7 +33,6 @@ Check individual repository contribution guidelines for specific details.
 - **[Rundeck Documentation](https://docs.rundeck.com/)** - Official Rundeck docs
 - **[Plugin Development Guide](https://docs.rundeck.com/docs/developer/)** - Learn to build Rundeck plugins
 - **[Rundeck Community](https://community.rundeck.com/)** - Join the discussion
-- **[Security Scanning Info](https://github.com/rundeck-plugins/.github/blob/main/snyk-scan-info.md)** - Security scan setup for contributors
 
 ## About Rundeck
 

@@ -25,4 +25,3 @@ Read the canonical guide for the full context. The essentials below apply to wor
 
 ## Branch and CI conventions
 - Default branch is `main`. Target CI triggers at `main`.
-- Security scanning is centralized: `.github/workflows/snyk-scan.yml` calls the org reusable Snyk workflow (push/PR to `main`, weekly Monday 06:00 UTC, and manual dispatch).
