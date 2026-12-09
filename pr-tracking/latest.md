@@ -1,37 +1,44 @@
-# PR Report - 2026-12-08
+# PR Report - 2026-12-09
 
 ## Summary
 
 | Repository | Open PRs | Open Issues | Needs Attention |
 |------------|----------|-------------|-----------------|
-| [kubernetes](https://github.com/rundeck-plugins/kubernetes/pulls) | 15 | [4](https://github.com/rundeck-plugins/kubernetes/issues) | **14** |
-| [vault-storage](https://github.com/rundeck-plugins/vault-storage/pulls) | 13 | [4](https://github.com/rundeck-plugins/vault-storage/issues) | **12** |
-| [git-plugin](https://github.com/rundeck-plugins/git-plugin/pulls) | 1 | [1](https://github.com/rundeck-plugins/git-plugin/issues) | **1** |
-| [py-winrm-plugin](https://github.com/rundeck-plugins/py-winrm-plugin/pulls) | 6 | [1](https://github.com/rundeck-plugins/py-winrm-plugin/issues) | **5** |
-| [rundeck-s3-log-plugin](https://github.com/rundeck-plugins/rundeck-s3-log-plugin/pulls) | 3 | [1](https://github.com/rundeck-plugins/rundeck-s3-log-plugin/issues) | **2** |
-| [ansible-plugin](https://github.com/rundeck-plugins/ansible-plugin/pulls) | 2 | [0](https://github.com/rundeck-plugins/ansible-plugin/issues) | **1** |
-| [attribute-match-node-enhancer](https://github.com/rundeck-plugins/attribute-match-node-enhancer/pulls) | 3 | [0](https://github.com/rundeck-plugins/attribute-match-node-enhancer/issues) | **2** |
-| [aws-s3-model-source](https://github.com/rundeck-plugins/aws-s3-model-source/pulls) | 4 | [0](https://github.com/rundeck-plugins/aws-s3-model-source/issues) | **3** |
-| [aws-s3-steps](https://github.com/rundeck-plugins/aws-s3-steps/pulls) | 3 | [0](https://github.com/rundeck-plugins/aws-s3-steps/issues) | **2** |
-| [docker](https://github.com/rundeck-plugins/docker/pulls) | 3 | [0](https://github.com/rundeck-plugins/docker/issues) | **2** |
-| [http-notification](https://github.com/rundeck-plugins/http-notification/pulls) | 2 | [0](https://github.com/rundeck-plugins/http-notification/issues) | **1** |
-| [http-step](https://github.com/rundeck-plugins/http-step/pulls) | 2 | [0](https://github.com/rundeck-plugins/http-step/issues) | **1** |
-| [jq-json-logfilter](https://github.com/rundeck-plugins/jq-json-logfilter/pulls) | 2 | [0](https://github.com/rundeck-plugins/jq-json-logfilter/issues) | **1** |
-| [multiline-regex-datacapture-filter](https://github.com/rundeck-plugins/multiline-regex-datacapture-filter/pulls) | 3 | [0](https://github.com/rundeck-plugins/multiline-regex-datacapture-filter/issues) | **2** |
-| [nixy-step-plugins](https://github.com/rundeck-plugins/nixy-step-plugins/pulls) | 3 | [0](https://github.com/rundeck-plugins/nixy-step-plugins/issues) | **2** |
-| [openssh-node-execution](https://github.com/rundeck-plugins/openssh-node-execution/pulls) | 1 | [0](https://github.com/rundeck-plugins/openssh-node-execution/issues) | 0 |
-| [pagerduty-notification](https://github.com/rundeck-plugins/pagerduty-notification/pulls) | 2 | [0](https://github.com/rundeck-plugins/pagerduty-notification/issues) | **1** |
-| [puppet-apply-step](https://github.com/rundeck-plugins/puppet-apply-step/pulls) | 1 | [0](https://github.com/rundeck-plugins/puppet-apply-step/issues) | 0 |
-| [rundeck-azure-plugin](https://github.com/rundeck-plugins/rundeck-azure-plugin/pulls) | 3 | [0](https://github.com/rundeck-plugins/rundeck-azure-plugin/issues) | **1** |
-| [rundeck-azure-storage-plugin](https://github.com/rundeck-plugins/rundeck-azure-storage-plugin/pulls) | 3 | [0](https://github.com/rundeck-plugins/rundeck-azure-storage-plugin/issues) | **2** |
-| [rundeck-ec2-nodes-plugin](https://github.com/rundeck-plugins/rundeck-ec2-nodes-plugin/pulls) | 3 | [0](https://github.com/rundeck-plugins/rundeck-ec2-nodes-plugin/issues) | **2** |
-| [rundeck-plugin-examples](https://github.com/rundeck-plugins/rundeck-plugin-examples/pulls) | 3 | [0](https://github.com/rundeck-plugins/rundeck-plugin-examples/issues) | **3** |
-| [salt-step](https://github.com/rundeck-plugins/salt-step/pulls) | 1 | [0](https://github.com/rundeck-plugins/salt-step/issues) | **1** |
-| [slack-incoming-webhook-plugin](https://github.com/rundeck-plugins/slack-incoming-webhook-plugin/pulls) | 2 | [0](https://github.com/rundeck-plugins/slack-incoming-webhook-plugin/issues) | **1** |
-| [sshj-plugin](https://github.com/rundeck-plugins/sshj-plugin/pulls) | 8 | [0](https://github.com/rundeck-plugins/sshj-plugin/issues) | **7** |
-| [yaml-text-source](https://github.com/rundeck-plugins/yaml-text-source/pulls) | 3 | [0](https://github.com/rundeck-plugins/yaml-text-source/issues) | **2** |
+| [kubernetes](https://github.com/rundeck-plugins/kubernetes/pulls) | 16 | [4](https://github.com/rundeck-plugins/kubernetes/issues) | **14** |
+| [vault-storage](https://github.com/rundeck-plugins/vault-storage/pulls) | 14 | [4](https://github.com/rundeck-plugins/vault-storage/issues) | **12** |
+| [git-plugin](https://github.com/rundeck-plugins/git-plugin/pulls) | 2 | [1](https://github.com/rundeck-plugins/git-plugin/issues) | **1** |
+| [py-winrm-plugin](https://github.com/rundeck-plugins/py-winrm-plugin/pulls) | 7 | [1](https://github.com/rundeck-plugins/py-winrm-plugin/issues) | **5** |
+| [rundeck-s3-log-plugin](https://github.com/rundeck-plugins/rundeck-s3-log-plugin/pulls) | 4 | [1](https://github.com/rundeck-plugins/rundeck-s3-log-plugin/issues) | **2** |
+| [.github](https://github.com/rundeck-plugins/.github/pulls) | 1 | [0](https://github.com/rundeck-plugins/.github/issues) | 0 |
+| [ansible-plugin](https://github.com/rundeck-plugins/ansible-plugin/pulls) | 3 | [0](https://github.com/rundeck-plugins/ansible-plugin/issues) | **1** |
+| [attribute-match-node-enhancer](https://github.com/rundeck-plugins/attribute-match-node-enhancer/pulls) | 4 | [0](https://github.com/rundeck-plugins/attribute-match-node-enhancer/issues) | **2** |
+| [aws-s3-model-source](https://github.com/rundeck-plugins/aws-s3-model-source/pulls) | 5 | [0](https://github.com/rundeck-plugins/aws-s3-model-source/issues) | **3** |
+| [aws-s3-steps](https://github.com/rundeck-plugins/aws-s3-steps/pulls) | 4 | [0](https://github.com/rundeck-plugins/aws-s3-steps/issues) | **2** |
+| [awsworkshop](https://github.com/rundeck-plugins/awsworkshop/pulls) | 1 | [0](https://github.com/rundeck-plugins/awsworkshop/issues) | 0 |
+| [build-zip](https://github.com/rundeck-plugins/build-zip/pulls) | 1 | [0](https://github.com/rundeck-plugins/build-zip/issues) | 0 |
+| [docker](https://github.com/rundeck-plugins/docker/pulls) | 4 | [0](https://github.com/rundeck-plugins/docker/issues) | **2** |
+| [h2-v2-migration](https://github.com/rundeck-plugins/h2-v2-migration/pulls) | 1 | [0](https://github.com/rundeck-plugins/h2-v2-migration/issues) | 0 |
+| [http-notification](https://github.com/rundeck-plugins/http-notification/pulls) | 3 | [0](https://github.com/rundeck-plugins/http-notification/issues) | **1** |
+| [http-step](https://github.com/rundeck-plugins/http-step/pulls) | 3 | [0](https://github.com/rundeck-plugins/http-step/issues) | **1** |
+| [java-keytool-steps](https://github.com/rundeck-plugins/java-keytool-steps/pulls) | 1 | [0](https://github.com/rundeck-plugins/java-keytool-steps/issues) | 0 |
+| [jq-json-logfilter](https://github.com/rundeck-plugins/jq-json-logfilter/pulls) | 3 | [0](https://github.com/rundeck-plugins/jq-json-logfilter/issues) | **1** |
+| [multiline-regex-datacapture-filter](https://github.com/rundeck-plugins/multiline-regex-datacapture-filter/pulls) | 4 | [0](https://github.com/rundeck-plugins/multiline-regex-datacapture-filter/issues) | **2** |
+| [nixy-step-plugins](https://github.com/rundeck-plugins/nixy-step-plugins/pulls) | 4 | [0](https://github.com/rundeck-plugins/nixy-step-plugins/issues) | **2** |
+| [openssh-node-execution](https://github.com/rundeck-plugins/openssh-node-execution/pulls) | 2 | [0](https://github.com/rundeck-plugins/openssh-node-execution/issues) | 0 |
+| [pagerduty-notification](https://github.com/rundeck-plugins/pagerduty-notification/pulls) | 3 | [0](https://github.com/rundeck-plugins/pagerduty-notification/issues) | **1** |
+| [puppet-apply-step](https://github.com/rundeck-plugins/puppet-apply-step/pulls) | 2 | [0](https://github.com/rundeck-plugins/puppet-apply-step/issues) | 0 |
+| [rundeck-azure-plugin](https://github.com/rundeck-plugins/rundeck-azure-plugin/pulls) | 4 | [0](https://github.com/rundeck-plugins/rundeck-azure-plugin/issues) | **1** |
+| [rundeck-azure-storage-plugin](https://github.com/rundeck-plugins/rundeck-azure-storage-plugin/pulls) | 4 | [0](https://github.com/rundeck-plugins/rundeck-azure-storage-plugin/issues) | **2** |
+| [rundeck-ec2-nodes-plugin](https://github.com/rundeck-plugins/rundeck-ec2-nodes-plugin/pulls) | 4 | [0](https://github.com/rundeck-plugins/rundeck-ec2-nodes-plugin/issues) | **2** |
+| [rundeck-plugin-examples](https://github.com/rundeck-plugins/rundeck-plugin-examples/pulls) | 4 | [0](https://github.com/rundeck-plugins/rundeck-plugin-examples/issues) | **3** |
+| [salt-step](https://github.com/rundeck-plugins/salt-step/pulls) | 2 | [0](https://github.com/rundeck-plugins/salt-step/issues) | **1** |
+| [slack-incoming-webhook-plugin](https://github.com/rundeck-plugins/slack-incoming-webhook-plugin/pulls) | 3 | [0](https://github.com/rundeck-plugins/slack-incoming-webhook-plugin/issues) | **1** |
+| [sshj-plugin](https://github.com/rundeck-plugins/sshj-plugin/pulls) | 9 | [0](https://github.com/rundeck-plugins/sshj-plugin/issues) | **7** |
+| [ui-job-metrics](https://github.com/rundeck-plugins/ui-job-metrics/pulls) | 1 | [0](https://github.com/rundeck-plugins/ui-job-metrics/issues) | 0 |
+| [ui-plugin-examples](https://github.com/rundeck-plugins/ui-plugin-examples/pulls) | 1 | [0](https://github.com/rundeck-plugins/ui-plugin-examples/issues) | 0 |
+| [yaml-text-source](https://github.com/rundeck-plugins/yaml-text-source/pulls) | 4 | [0](https://github.com/rundeck-plugins/yaml-text-source/issues) | **2** |
 
-**Total Open PRs:** 95 across 26 repositories
+**Total Open PRs:** 128 across 33 repositories
 **Total Open Issues:** 11 across 5 repositories
 **PRs Needing Attention:** 71
 
@@ -41,69 +48,13 @@
 
 PRs where community has most recent activity (comment or commit):
 
-- **sshj-plugin #200**: [RUN-0000] Update dependency axios to v1.22.0
+- **yaml-text-source #20**: [RUN-0000] Update plugin pl.allegro.tech.build.axion-release to v1.21.5
   - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/200
+  - Link: https://github.com/rundeck-plugins/yaml-text-source/pull/20
 
-- **sshj-plugin #199**: [RUN-0000] Update dependency @types/node to v24.19.4
+- **yaml-text-source #19**: [RUN-0000] Update Gradle to v8.14.7
   - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/199
-
-- **sshj-plugin #198**: [RUN-0000] Update docker images (ci)
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/198
-
-- **sshj-plugin #197**: [RUN-0000] Update Gradle to v8.14.7
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/197
-
-- **sshj-plugin #195**: [RUN-0000] Update dependency follow-redirects to v1.16.3
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/195
-
-- **sshj-plugin #194**: [RUN-0000] Update dependency org.apache.commons:commons-lang3 to v3.22.0
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/194
-
-- **sshj-plugin #191**: Cleanup ssh client connections on copy fails
-  - Last activity: opened by @sideshowcecil
-  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/191
-
-- **rundeck-s3-log-plugin #98**: [RUN-5146] Restore S3-compatible log uploads
-  - Last activity: reviewed by @elquimeras
-  - Link: https://github.com/rundeck-plugins/rundeck-s3-log-plugin/pull/98
-
-- **rundeck-s3-log-plugin #97**: [RUN-0000] Update Gradle to v8.14.7
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/rundeck-s3-log-plugin/pull/97
-
-- **rundeck-azure-plugin #104**: [RUN-0000] Update Gradle to v8.14.7
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/rundeck-azure-plugin/pull/104
-
-- **rundeck-ec2-nodes-plugin #253**: [RUN-0000] Update Gradle to v8.14.7
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/rundeck-ec2-nodes-plugin/pull/253
-
-- **rundeck-ec2-nodes-plugin #252**: [RUN-0000] Update dependency com.fasterxml.jackson.core:jackson-databind to v2.23.0
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/rundeck-ec2-nodes-plugin/pull/252
-
-- **http-notification #59**: [RUN-0000] Update Gradle to v8.14.7
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/http-notification/pull/59
-
-- **jq-json-logfilter #44**: [RUN-0000] Update Gradle to v8.14.7
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/jq-json-logfilter/pull/44
-
-- **pagerduty-notification #63**: [RUN-0000] Update Gradle to v8.14.7
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/pagerduty-notification/pull/63
-
-- **slack-incoming-webhook-plugin #91**: [RUN-0000] Update Gradle to v8.14.7
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/slack-incoming-webhook-plugin/pull/91
+  - Link: https://github.com/rundeck-plugins/yaml-text-source/pull/19
 
 - **vault-storage #142**: Stop calling lookup-self before every Vault read
   - Last activity: reviewed by @skywalkw3r
@@ -153,41 +104,69 @@ PRs where community has most recent activity (comment or commit):
   - Last activity: opened by @app/renovate
   - Link: https://github.com/rundeck-plugins/vault-storage/pull/127
 
-- **http-step #78**: [RUN-0000] Update Gradle to v8.14.7
+- **sshj-plugin #200**: [RUN-0000] Update dependency axios to v1.22.0
   - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/http-step/pull/78
+  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/200
 
-- **ansible-plugin #484**: [RUN-0000] Update Gradle to v8.14.7
+- **sshj-plugin #199**: [RUN-0000] Update dependency @types/node to v24.19.4
   - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/ansible-plugin/pull/484
+  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/199
 
-- **aws-s3-model-source #65**: [RUN-0000] Update Gradle to v8.14.7
+- **sshj-plugin #198**: [RUN-0000] Update docker images (ci)
   - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/aws-s3-model-source/pull/65
+  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/198
 
-- **aws-s3-model-source #64**: [RUN-0000] Update dependency com.fasterxml.jackson.core:jackson-databind to v2.23.0
+- **sshj-plugin #197**: [RUN-0000] Update Gradle to v8.14.7
   - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/aws-s3-model-source/pull/64
+  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/197
 
-- **aws-s3-model-source #63**: [RUN-5123] Migrate to AWS SDK for Java v2
-  - Last activity: reviewed by @ncofreortiz-hub
-  - Link: https://github.com/rundeck-plugins/aws-s3-model-source/pull/63
-
-- **multiline-regex-datacapture-filter #45**: [RUN-0000] Update plugin pl.allegro.tech.build.axion-release to v1.21.5
+- **sshj-plugin #195**: [RUN-0000] Update dependency follow-redirects to v1.16.3
   - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/multiline-regex-datacapture-filter/pull/45
+  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/195
 
-- **multiline-regex-datacapture-filter #44**: [RUN-0000] Update Gradle to v8.14.7
+- **sshj-plugin #194**: [RUN-0000] Update dependency org.apache.commons:commons-lang3 to v3.22.0
   - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/multiline-regex-datacapture-filter/pull/44
+  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/194
 
-- **attribute-match-node-enhancer #68**: [RUN-0000] Update Gradle to v8.14.7
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/attribute-match-node-enhancer/pull/68
+- **sshj-plugin #191**: Cleanup ssh client connections on copy fails
+  - Last activity: opened by @sideshowcecil
+  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/191
 
-- **attribute-match-node-enhancer #67**: [RUN-0000] Update dependency org.apache.commons:commons-lang3 to v3.22.0
+- **slack-incoming-webhook-plugin #91**: [RUN-0000] Update Gradle to v8.14.7
   - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/attribute-match-node-enhancer/pull/67
+  - Link: https://github.com/rundeck-plugins/slack-incoming-webhook-plugin/pull/91
+
+- **salt-step #63**: [RUN-0000] Update Gradle to v8.14.7
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/salt-step/pull/63
+
+- **rundeck-s3-log-plugin #98**: [RUN-5146] Restore S3-compatible log uploads
+  - Last activity: reviewed by @elquimeras
+  - Link: https://github.com/rundeck-plugins/rundeck-s3-log-plugin/pull/98
+
+- **rundeck-s3-log-plugin #97**: [RUN-0000] Update Gradle to v8.14.7
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/rundeck-s3-log-plugin/pull/97
+
+- **rundeck-plugin-examples #41**: [RUN-0000] Update Gradle to v8.14.7
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/rundeck-plugin-examples/pull/41
+
+- **rundeck-plugin-examples #40**: [RUN-0000] Update dependency org.apache.commons:commons-lang3 to v3.22.0
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/rundeck-plugin-examples/pull/40
+
+- **rundeck-plugin-examples #39**: [RUN-0000] Update dependency com.fasterxml.jackson:jackson-bom to v2.23.0
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/rundeck-plugin-examples/pull/39
+
+- **rundeck-ec2-nodes-plugin #253**: [RUN-0000] Update Gradle to v8.14.7
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/rundeck-ec2-nodes-plugin/pull/253
+
+- **rundeck-ec2-nodes-plugin #252**: [RUN-0000] Update dependency com.fasterxml.jackson.core:jackson-databind to v2.23.0
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/rundeck-ec2-nodes-plugin/pull/252
 
 - **rundeck-azure-storage-plugin #31**: [RUN-0000] Update plugin pl.allegro.tech.build.axion-release to v1.21.5
   - Last activity: opened by @app/renovate
@@ -197,13 +176,9 @@ PRs where community has most recent activity (comment or commit):
   - Last activity: opened by @app/renovate
   - Link: https://github.com/rundeck-plugins/rundeck-azure-storage-plugin/pull/30
 
-- **aws-s3-steps #33**: [RUN-0000] Update plugin pl.allegro.tech.build.axion-release to v1.21.5
+- **rundeck-azure-plugin #104**: [RUN-0000] Update Gradle to v8.14.7
   - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/aws-s3-steps/pull/33
-
-- **aws-s3-steps #32**: [RUN-0000] Update Gradle to v8.14.7
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/aws-s3-steps/pull/32
+  - Link: https://github.com/rundeck-plugins/rundeck-azure-plugin/pull/104
 
 - **py-winrm-plugin #154**: [RUN-0000] Update plugin pl.allegro.tech.build.axion-release to v1.21.5
   - Last activity: opened by @app/renovate
@@ -224,6 +199,26 @@ PRs where community has most recent activity (comment or commit):
 - **py-winrm-plugin #135**: Add support for client certificate based authentication
   - Last activity: commented by @sideshowcecil
   - Link: https://github.com/rundeck-plugins/py-winrm-plugin/pull/135
+
+- **pagerduty-notification #63**: [RUN-0000] Update Gradle to v8.14.7
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/pagerduty-notification/pull/63
+
+- **nixy-step-plugins #55**: [RUN-0000] Update plugin pl.allegro.tech.build.axion-release to v1.21.5
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/nixy-step-plugins/pull/55
+
+- **nixy-step-plugins #54**: [RUN-0000] Update Gradle to v8.14.7
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/nixy-step-plugins/pull/54
+
+- **multiline-regex-datacapture-filter #45**: [RUN-0000] Update plugin pl.allegro.tech.build.axion-release to v1.21.5
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/multiline-regex-datacapture-filter/pull/45
+
+- **multiline-regex-datacapture-filter #44**: [RUN-0000] Update Gradle to v8.14.7
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/multiline-regex-datacapture-filter/pull/44
 
 - **kubernetes #258**: fix(deps): address CVE-2026-44431, CVE-2026-44432, CVE-2026-97687, CVE-2026-97689, and certifi advisory GHSA-6q48-6c7w-9gw
   - Last activity: opened by @gnomeria
@@ -281,13 +276,21 @@ PRs where community has most recent activity (comment or commit):
   - Last activity: opened by @app/renovate
   - Link: https://github.com/rundeck-plugins/kubernetes/pull/241
 
-- **yaml-text-source #20**: [RUN-0000] Update plugin pl.allegro.tech.build.axion-release to v1.21.5
+- **jq-json-logfilter #44**: [RUN-0000] Update Gradle to v8.14.7
   - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/yaml-text-source/pull/20
+  - Link: https://github.com/rundeck-plugins/jq-json-logfilter/pull/44
 
-- **yaml-text-source #19**: [RUN-0000] Update Gradle to v8.14.7
+- **http-step #78**: [RUN-0000] Update Gradle to v8.14.7
   - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/yaml-text-source/pull/19
+  - Link: https://github.com/rundeck-plugins/http-step/pull/78
+
+- **http-notification #59**: [RUN-0000] Update Gradle to v8.14.7
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/http-notification/pull/59
+
+- **git-plugin #95**: [RUN-0000] Update Gradle to v8.14.7
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/git-plugin/pull/95
 
 - **docker #99**: [RUN-0000] Update plugin pl.allegro.tech.build.axion-release to v1.21.5
   - Last activity: opened by @app/renovate
@@ -297,33 +300,37 @@ PRs where community has most recent activity (comment or commit):
   - Last activity: opened by @app/renovate
   - Link: https://github.com/rundeck-plugins/docker/pull/98
 
-- **nixy-step-plugins #55**: [RUN-0000] Update plugin pl.allegro.tech.build.axion-release to v1.21.5
+- **aws-s3-steps #33**: [RUN-0000] Update plugin pl.allegro.tech.build.axion-release to v1.21.5
   - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/nixy-step-plugins/pull/55
+  - Link: https://github.com/rundeck-plugins/aws-s3-steps/pull/33
 
-- **nixy-step-plugins #54**: [RUN-0000] Update Gradle to v8.14.7
+- **aws-s3-steps #32**: [RUN-0000] Update Gradle to v8.14.7
   - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/nixy-step-plugins/pull/54
+  - Link: https://github.com/rundeck-plugins/aws-s3-steps/pull/32
 
-- **git-plugin #95**: [RUN-0000] Update Gradle to v8.14.7
+- **aws-s3-model-source #65**: [RUN-0000] Update Gradle to v8.14.7
   - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/git-plugin/pull/95
+  - Link: https://github.com/rundeck-plugins/aws-s3-model-source/pull/65
 
-- **salt-step #63**: [RUN-0000] Update Gradle to v8.14.7
+- **aws-s3-model-source #64**: [RUN-0000] Update dependency com.fasterxml.jackson.core:jackson-databind to v2.23.0
   - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/salt-step/pull/63
+  - Link: https://github.com/rundeck-plugins/aws-s3-model-source/pull/64
 
-- **rundeck-plugin-examples #41**: [RUN-0000] Update Gradle to v8.14.7
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/rundeck-plugin-examples/pull/41
+- **aws-s3-model-source #63**: [RUN-5123] Migrate to AWS SDK for Java v2
+  - Last activity: reviewed by @ncofreortiz-hub
+  - Link: https://github.com/rundeck-plugins/aws-s3-model-source/pull/63
 
-- **rundeck-plugin-examples #40**: [RUN-0000] Update dependency org.apache.commons:commons-lang3 to v3.22.0
+- **attribute-match-node-enhancer #68**: [RUN-0000] Update Gradle to v8.14.7
   - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/rundeck-plugin-examples/pull/40
+  - Link: https://github.com/rundeck-plugins/attribute-match-node-enhancer/pull/68
 
-- **rundeck-plugin-examples #39**: [RUN-0000] Update dependency com.fasterxml.jackson:jackson-bom to v2.23.0
+- **attribute-match-node-enhancer #67**: [RUN-0000] Update dependency org.apache.commons:commons-lang3 to v3.22.0
   - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/rundeck-plugin-examples/pull/39
+  - Link: https://github.com/rundeck-plugins/attribute-match-node-enhancer/pull/67
+
+- **ansible-plugin #484**: [RUN-0000] Update Gradle to v8.14.7
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/ansible-plugin/pull/484
 
 
 ---
