@@ -1,4 +1,4 @@
-# PR Report - 2026-12-13
+# PR Report - 2026-12-14
 
 ## Summary
 
@@ -30,7 +30,7 @@
 | [rundeck-azure-plugin](https://github.com/rundeck-plugins/rundeck-azure-plugin/pulls) | 4 | [0](https://github.com/rundeck-plugins/rundeck-azure-plugin/issues) | **2** |
 | [rundeck-azure-storage-plugin](https://github.com/rundeck-plugins/rundeck-azure-storage-plugin/pulls) | 4 | [0](https://github.com/rundeck-plugins/rundeck-azure-storage-plugin/issues) | **2** |
 | [rundeck-ec2-nodes-plugin](https://github.com/rundeck-plugins/rundeck-ec2-nodes-plugin/pulls) | 4 | [0](https://github.com/rundeck-plugins/rundeck-ec2-nodes-plugin/issues) | **3** |
-| [rundeck-plugin-examples](https://github.com/rundeck-plugins/rundeck-plugin-examples/pulls) | 4 | [0](https://github.com/rundeck-plugins/rundeck-plugin-examples/issues) | **3** |
+| [rundeck-plugin-examples](https://github.com/rundeck-plugins/rundeck-plugin-examples/pulls) | 5 | [0](https://github.com/rundeck-plugins/rundeck-plugin-examples/issues) | **4** |
 | [salt-step](https://github.com/rundeck-plugins/salt-step/pulls) | 2 | [0](https://github.com/rundeck-plugins/salt-step/issues) | **1** |
 | [slack-incoming-webhook-plugin](https://github.com/rundeck-plugins/slack-incoming-webhook-plugin/pulls) | 3 | [0](https://github.com/rundeck-plugins/slack-incoming-webhook-plugin/issues) | **2** |
 | [sshj-plugin](https://github.com/rundeck-plugins/sshj-plugin/pulls) | 9 | [0](https://github.com/rundeck-plugins/sshj-plugin/issues) | **8** |
@@ -38,15 +38,31 @@
 | [ui-plugin-examples](https://github.com/rundeck-plugins/ui-plugin-examples/pulls) | 1 | [0](https://github.com/rundeck-plugins/ui-plugin-examples/issues) | 0 |
 | [yaml-text-source](https://github.com/rundeck-plugins/yaml-text-source/pulls) | 4 | [0](https://github.com/rundeck-plugins/yaml-text-source/issues) | **2** |
 
-**Total Open PRs:** 128 across 33 repositories
+**Total Open PRs:** 129 across 33 repositories
 **Total Open Issues:** 11 across 5 repositories
-**PRs Needing Attention:** 81
+**PRs Needing Attention:** 82
 
 ---
 
 ## PRs Needing Attention
 
 PRs where community has most recent activity (comment or commit):
+
+- **rundeck-plugin-examples #43**: [RUN-0000] Update dependency org.rundeck:rundeck-core to v6.4.0-20261209
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/rundeck-plugin-examples/pull/43
+
+- **rundeck-plugin-examples #41**: [RUN-0000] Update Gradle to v8.14.7
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/rundeck-plugin-examples/pull/41
+
+- **rundeck-plugin-examples #40**: [RUN-0000] Update dependency org.apache.commons:commons-lang3 to v3.22.0
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/rundeck-plugin-examples/pull/40
+
+- **rundeck-plugin-examples #39**: [RUN-0000] Update dependency com.fasterxml.jackson:jackson-bom to v2.23.0
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/rundeck-plugin-examples/pull/39
 
 - **vault-storage #142**: Stop calling lookup-self before every Vault read
   - Last activity: reviewed by @skywalkw3r
@@ -247,18 +263,6 @@ PRs where community has most recent activity (comment or commit):
 - **salt-step #63**: [RUN-0000] Update Gradle to v8.14.7
   - Last activity: opened by @app/renovate
   - Link: https://github.com/rundeck-plugins/salt-step/pull/63
-
-- **rundeck-plugin-examples #41**: [RUN-0000] Update Gradle to v8.14.7
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/rundeck-plugin-examples/pull/41
-
-- **rundeck-plugin-examples #40**: [RUN-0000] Update dependency org.apache.commons:commons-lang3 to v3.22.0
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/rundeck-plugin-examples/pull/40
-
-- **rundeck-plugin-examples #39**: [RUN-0000] Update dependency com.fasterxml.jackson:jackson-bom to v2.23.0
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/rundeck-plugin-examples/pull/39
 
 - **rundeck-azure-storage-plugin #31**: [RUN-0000] Update plugin pl.allegro.tech.build.axion-release to v1.21.5
   - Last activity: opened by @app/renovate
