@@ -1,4 +1,4 @@
-# PR Report - 2026-12-16
+# PR Report - 2026-12-17
 
 ## Summary
 
@@ -10,29 +10,69 @@
 | [py-winrm-plugin](https://github.com/rundeck-plugins/py-winrm-plugin/pulls) | 3 | [1](https://github.com/rundeck-plugins/py-winrm-plugin/issues) | **3** |
 | [rundeck-s3-log-plugin](https://github.com/rundeck-plugins/rundeck-s3-log-plugin/pulls) | 1 | [1](https://github.com/rundeck-plugins/rundeck-s3-log-plugin/issues) | **1** |
 | [.github](https://github.com/rundeck-plugins/.github/pulls) | 1 | [0](https://github.com/rundeck-plugins/.github/issues) | 0 |
-| [attribute-match-node-enhancer](https://github.com/rundeck-plugins/attribute-match-node-enhancer/pulls) | 1 | [0](https://github.com/rundeck-plugins/attribute-match-node-enhancer/issues) | **1** |
-| [aws-s3-model-source](https://github.com/rundeck-plugins/aws-s3-model-source/pulls) | 2 | [0](https://github.com/rundeck-plugins/aws-s3-model-source/issues) | **2** |
+| [attribute-match-node-enhancer](https://github.com/rundeck-plugins/attribute-match-node-enhancer/pulls) | 2 | [0](https://github.com/rundeck-plugins/attribute-match-node-enhancer/issues) | **2** |
+| [aws-s3-model-source](https://github.com/rundeck-plugins/aws-s3-model-source/pulls) | 3 | [0](https://github.com/rundeck-plugins/aws-s3-model-source/issues) | **3** |
 | [awsworkshop](https://github.com/rundeck-plugins/awsworkshop/pulls) | 1 | [0](https://github.com/rundeck-plugins/awsworkshop/issues) | 0 |
 | [build-zip](https://github.com/rundeck-plugins/build-zip/pulls) | 1 | [0](https://github.com/rundeck-plugins/build-zip/issues) | 0 |
 | [h2-v2-migration](https://github.com/rundeck-plugins/h2-v2-migration/pulls) | 1 | [0](https://github.com/rundeck-plugins/h2-v2-migration/issues) | 0 |
 | [java-keytool-steps](https://github.com/rundeck-plugins/java-keytool-steps/pulls) | 1 | [0](https://github.com/rundeck-plugins/java-keytool-steps/issues) | 0 |
 | [rundeck-azure-plugin](https://github.com/rundeck-plugins/rundeck-azure-plugin/pulls) | 1 | [0](https://github.com/rundeck-plugins/rundeck-azure-plugin/issues) | 0 |
-| [rundeck-ec2-nodes-plugin](https://github.com/rundeck-plugins/rundeck-ec2-nodes-plugin/pulls) | 1 | [0](https://github.com/rundeck-plugins/rundeck-ec2-nodes-plugin/issues) | **1** |
+| [rundeck-ec2-nodes-plugin](https://github.com/rundeck-plugins/rundeck-ec2-nodes-plugin/pulls) | 2 | [0](https://github.com/rundeck-plugins/rundeck-ec2-nodes-plugin/issues) | **2** |
 | [rundeck-plugin-examples](https://github.com/rundeck-plugins/rundeck-plugin-examples/pulls) | 5 | [0](https://github.com/rundeck-plugins/rundeck-plugin-examples/issues) | **4** |
 | [salt-step](https://github.com/rundeck-plugins/salt-step/pulls) | 1 | [0](https://github.com/rundeck-plugins/salt-step/issues) | **1** |
-| [sshj-plugin](https://github.com/rundeck-plugins/sshj-plugin/pulls) | 1 | [0](https://github.com/rundeck-plugins/sshj-plugin/issues) | **1** |
+| [sshj-plugin](https://github.com/rundeck-plugins/sshj-plugin/pulls) | 2 | [0](https://github.com/rundeck-plugins/sshj-plugin/issues) | **2** |
 | [ui-job-metrics](https://github.com/rundeck-plugins/ui-job-metrics/pulls) | 1 | [0](https://github.com/rundeck-plugins/ui-job-metrics/issues) | 0 |
 | [ui-plugin-examples](https://github.com/rundeck-plugins/ui-plugin-examples/pulls) | 1 | [0](https://github.com/rundeck-plugins/ui-plugin-examples/issues) | 0 |
 
-**Total Open PRs:** 45 across 19 repositories
+**Total Open PRs:** 49 across 19 repositories
 **Total Open Issues:** 11 across 5 repositories
-**PRs Needing Attention:** 36
+**PRs Needing Attention:** 40
 
 ---
 
 ## PRs Needing Attention
 
 PRs where community has most recent activity (comment or commit):
+
+- **attribute-match-node-enhancer #72**: [RUN-0000] Update dependency pl.allegro.tech.build.axion-release to v1.21.5
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/attribute-match-node-enhancer/pull/72
+
+- **attribute-match-node-enhancer #71**: [RUN-0000] Update Gradle to v9.9.4
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/attribute-match-node-enhancer/pull/71
+
+- **aws-s3-model-source #69**: [RUN-0000] Update gradle minor/patch dependencies
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/aws-s3-model-source/pull/69
+
+- **aws-s3-model-source #68**: [RUN-0000] Update Gradle to v9.9.4
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/aws-s3-model-source/pull/68
+
+- **aws-s3-model-source #63**: [RUN-5123] Migrate to AWS SDK for Java v2
+  - Last activity: reviewed by @ncofreortiz-hub
+  - Link: https://github.com/rundeck-plugins/aws-s3-model-source/pull/63
+
+- **rundeck-s3-log-plugin #98**: [RUN-5146] Restore S3-compatible log uploads
+  - Last activity: reviewed by @elquimeras
+  - Link: https://github.com/rundeck-plugins/rundeck-s3-log-plugin/pull/98
+
+- **rundeck-ec2-nodes-plugin #257**: [RUN-0000] Update gradle minor/patch dependencies
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/rundeck-ec2-nodes-plugin/pull/257
+
+- **rundeck-ec2-nodes-plugin #256**: [RUN-0000] Update Gradle to v9.9.4
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/rundeck-ec2-nodes-plugin/pull/256
+
+- **sshj-plugin #204**: [RUN-0000] Update gradle minor/patch dependencies
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/204
+
+- **sshj-plugin #191**: Cleanup ssh client connections on copy fails
+  - Last activity: opened by @sideshowcecil
+  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/191
 
 - **vault-storage #142**: Stop calling lookup-self before every Vault read
   - Last activity: reviewed by @skywalkw3r
@@ -73,18 +113,6 @@ PRs where community has most recent activity (comment or commit):
 - **vault-storage #129**: Fix listDirectorySubdirs(String) returning keys instead of subdirectories
   - Last activity: opened by @skywalkw3r
   - Link: https://github.com/rundeck-plugins/vault-storage/pull/129
-
-- **rundeck-ec2-nodes-plugin #256**: [RUN-0000] Update Gradle to v9.9.4
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/rundeck-ec2-nodes-plugin/pull/256
-
-- **sshj-plugin #191**: Cleanup ssh client connections on copy fails
-  - Last activity: opened by @sideshowcecil
-  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/191
-
-- **rundeck-s3-log-plugin #98**: [RUN-5146] Restore S3-compatible log uploads
-  - Last activity: reviewed by @elquimeras
-  - Link: https://github.com/rundeck-plugins/rundeck-s3-log-plugin/pull/98
 
 - **py-winrm-plugin #153**: Decode winrm-check output and normalize Windows line endings
   - Last activity: commented by @jgarces-pd
@@ -141,18 +169,6 @@ PRs where community has most recent activity (comment or commit):
 - **kubernetes #244**: Wait for Job: fail when the Job failed or did not finish
   - Last activity: opened by @skywalkw3r
   - Link: https://github.com/rundeck-plugins/kubernetes/pull/244
-
-- **aws-s3-model-source #68**: [RUN-0000] Update Gradle to v9.9.4
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/aws-s3-model-source/pull/68
-
-- **aws-s3-model-source #63**: [RUN-5123] Migrate to AWS SDK for Java v2
-  - Last activity: reviewed by @ncofreortiz-hub
-  - Link: https://github.com/rundeck-plugins/aws-s3-model-source/pull/63
-
-- **attribute-match-node-enhancer #71**: [RUN-0000] Update Gradle to v9.9.4
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/attribute-match-node-enhancer/pull/71
 
 - **salt-step #66**: [RUN-0000] Update Gradle to v9.9.4
   - Last activity: opened by @app/renovate
