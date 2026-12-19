@@ -1,4 +1,4 @@
-# PR Report - 2026-12-18
+# PR Report - 2026-12-19
 
 ## Summary
 
@@ -12,19 +12,13 @@
 | [.github](https://github.com/rundeck-plugins/.github/pulls) | 1 | [0](https://github.com/rundeck-plugins/.github/issues) | 0 |
 | [attribute-match-node-enhancer](https://github.com/rundeck-plugins/attribute-match-node-enhancer/pulls) | 2 | [0](https://github.com/rundeck-plugins/attribute-match-node-enhancer/issues) | **2** |
 | [aws-s3-model-source](https://github.com/rundeck-plugins/aws-s3-model-source/pulls) | 3 | [0](https://github.com/rundeck-plugins/aws-s3-model-source/issues) | **3** |
-| [awsworkshop](https://github.com/rundeck-plugins/awsworkshop/pulls) | 1 | [0](https://github.com/rundeck-plugins/awsworkshop/issues) | 0 |
-| [build-zip](https://github.com/rundeck-plugins/build-zip/pulls) | 1 | [0](https://github.com/rundeck-plugins/build-zip/issues) | 0 |
-| [h2-v2-migration](https://github.com/rundeck-plugins/h2-v2-migration/pulls) | 1 | [0](https://github.com/rundeck-plugins/h2-v2-migration/issues) | 0 |
-| [java-keytool-steps](https://github.com/rundeck-plugins/java-keytool-steps/pulls) | 1 | [0](https://github.com/rundeck-plugins/java-keytool-steps/issues) | 0 |
 | [rundeck-azure-plugin](https://github.com/rundeck-plugins/rundeck-azure-plugin/pulls) | 1 | [0](https://github.com/rundeck-plugins/rundeck-azure-plugin/issues) | 0 |
 | [rundeck-ec2-nodes-plugin](https://github.com/rundeck-plugins/rundeck-ec2-nodes-plugin/pulls) | 2 | [0](https://github.com/rundeck-plugins/rundeck-ec2-nodes-plugin/issues) | **2** |
 | [rundeck-plugin-examples](https://github.com/rundeck-plugins/rundeck-plugin-examples/pulls) | 5 | [0](https://github.com/rundeck-plugins/rundeck-plugin-examples/issues) | **4** |
 | [salt-step](https://github.com/rundeck-plugins/salt-step/pulls) | 1 | [0](https://github.com/rundeck-plugins/salt-step/issues) | **1** |
 | [sshj-plugin](https://github.com/rundeck-plugins/sshj-plugin/pulls) | 2 | [0](https://github.com/rundeck-plugins/sshj-plugin/issues) | **2** |
-| [ui-job-metrics](https://github.com/rundeck-plugins/ui-job-metrics/pulls) | 1 | [0](https://github.com/rundeck-plugins/ui-job-metrics/issues) | 0 |
-| [ui-plugin-examples](https://github.com/rundeck-plugins/ui-plugin-examples/pulls) | 1 | [0](https://github.com/rundeck-plugins/ui-plugin-examples/issues) | 0 |
 
-**Total Open PRs:** 50 across 19 repositories
+**Total Open PRs:** 44 across 13 repositories
 **Total Open Issues:** 11 across 5 repositories
 **PRs Needing Attention:** 41
 
