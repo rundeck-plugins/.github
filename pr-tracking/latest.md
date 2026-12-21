@@ -1,4 +1,4 @@
-# PR Report - 2026-12-20
+# PR Report - 2026-12-21
 
 ## Summary
 
@@ -12,21 +12,38 @@
 | [.github](https://github.com/rundeck-plugins/.github/pulls) | 1 | [0](https://github.com/rundeck-plugins/.github/issues) | 0 |
 | [attribute-match-node-enhancer](https://github.com/rundeck-plugins/attribute-match-node-enhancer/pulls) | 2 | [0](https://github.com/rundeck-plugins/attribute-match-node-enhancer/issues) | **2** |
 | [aws-s3-model-source](https://github.com/rundeck-plugins/aws-s3-model-source/pulls) | 3 | [0](https://github.com/rundeck-plugins/aws-s3-model-source/issues) | **3** |
+| [aws-s3-steps](https://github.com/rundeck-plugins/aws-s3-steps/pulls) | 1 | [0](https://github.com/rundeck-plugins/aws-s3-steps/issues) | **1** |
 | [rundeck-azure-plugin](https://github.com/rundeck-plugins/rundeck-azure-plugin/pulls) | 1 | [0](https://github.com/rundeck-plugins/rundeck-azure-plugin/issues) | 0 |
 | [rundeck-ec2-nodes-plugin](https://github.com/rundeck-plugins/rundeck-ec2-nodes-plugin/pulls) | 2 | [0](https://github.com/rundeck-plugins/rundeck-ec2-nodes-plugin/issues) | **2** |
 | [rundeck-plugin-examples](https://github.com/rundeck-plugins/rundeck-plugin-examples/pulls) | 5 | [0](https://github.com/rundeck-plugins/rundeck-plugin-examples/issues) | **4** |
 | [salt-step](https://github.com/rundeck-plugins/salt-step/pulls) | 1 | [0](https://github.com/rundeck-plugins/salt-step/issues) | **1** |
-| [sshj-plugin](https://github.com/rundeck-plugins/sshj-plugin/pulls) | 2 | [0](https://github.com/rundeck-plugins/sshj-plugin/issues) | **2** |
+| [sshj-plugin](https://github.com/rundeck-plugins/sshj-plugin/pulls) | 3 | [0](https://github.com/rundeck-plugins/sshj-plugin/issues) | **3** |
 
-**Total Open PRs:** 44 across 13 repositories
+**Total Open PRs:** 46 across 14 repositories
 **Total Open Issues:** 11 across 5 repositories
-**PRs Needing Attention:** 41
+**PRs Needing Attention:** 43
 
 ---
 
 ## PRs Needing Attention
 
 PRs where community has most recent activity (comment or commit):
+
+- **aws-s3-steps #36**: [RUN-0000] Update gradle/actions digest to e8fca55
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/aws-s3-steps/pull/36
+
+- **sshj-plugin #205**: [RUN-0000] Update docker images (ci)
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/205
+
+- **sshj-plugin #204**: [RUN-0000] Update gradle minor/patch dependencies
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/204
+
+- **sshj-plugin #191**: Cleanup ssh client connections on copy fails
+  - Last activity: opened by @sideshowcecil
+  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/191
 
 - **vault-storage #145**: [RUN-0000] Update gradle minor/patch dependencies
   - Last activity: opened by @app/renovate
@@ -103,14 +120,6 @@ PRs where community has most recent activity (comment or commit):
 - **rundeck-ec2-nodes-plugin #256**: [RUN-0000] Update Gradle to v9.9.4
   - Last activity: opened by @app/renovate
   - Link: https://github.com/rundeck-plugins/rundeck-ec2-nodes-plugin/pull/256
-
-- **sshj-plugin #204**: [RUN-0000] Update gradle minor/patch dependencies
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/204
-
-- **sshj-plugin #191**: Cleanup ssh client connections on copy fails
-  - Last activity: opened by @sideshowcecil
-  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/191
 
 - **py-winrm-plugin #153**: Decode winrm-check output and normalize Windows line endings
   - Last activity: commented by @jgarces-pd
