@@ -1,4 +1,4 @@
-# PR Report - 2026-12-21
+# PR Report - 2026-12-22
 
 ## Summary
 
@@ -6,6 +6,7 @@
 |------------|----------|-------------|-----------------|
 | [kubernetes](https://github.com/rundeck-plugins/kubernetes/pulls) | 11 | [4](https://github.com/rundeck-plugins/kubernetes/issues) | **11** |
 | [vault-storage](https://github.com/rundeck-plugins/vault-storage/pulls) | 11 | [4](https://github.com/rundeck-plugins/vault-storage/issues) | **11** |
+| [ansible-plugin](https://github.com/rundeck-plugins/ansible-plugin/pulls) | 0 | [1](https://github.com/rundeck-plugins/ansible-plugin/issues) | 0 |
 | [git-plugin](https://github.com/rundeck-plugins/git-plugin/pulls) | 1 | [1](https://github.com/rundeck-plugins/git-plugin/issues) | **1** |
 | [py-winrm-plugin](https://github.com/rundeck-plugins/py-winrm-plugin/pulls) | 3 | [1](https://github.com/rundeck-plugins/py-winrm-plugin/issues) | **3** |
 | [rundeck-s3-log-plugin](https://github.com/rundeck-plugins/rundeck-s3-log-plugin/pulls) | 1 | [1](https://github.com/rundeck-plugins/rundeck-s3-log-plugin/issues) | **1** |
@@ -20,7 +21,7 @@
 | [sshj-plugin](https://github.com/rundeck-plugins/sshj-plugin/pulls) | 3 | [0](https://github.com/rundeck-plugins/sshj-plugin/issues) | **3** |
 
 **Total Open PRs:** 46 across 14 repositories
-**Total Open Issues:** 11 across 5 repositories
+**Total Open Issues:** 12 across 6 repositories
 **PRs Needing Attention:** 43
 
 ---
