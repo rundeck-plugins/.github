@@ -1,4 +1,4 @@
-# PR Report - 2026-12-22
+# PR Report - 2026-12-23
 
 ## Summary
 
@@ -12,7 +12,7 @@
 | [rundeck-s3-log-plugin](https://github.com/rundeck-plugins/rundeck-s3-log-plugin/pulls) | 1 | [1](https://github.com/rundeck-plugins/rundeck-s3-log-plugin/issues) | **1** |
 | [.github](https://github.com/rundeck-plugins/.github/pulls) | 1 | [0](https://github.com/rundeck-plugins/.github/issues) | 0 |
 | [attribute-match-node-enhancer](https://github.com/rundeck-plugins/attribute-match-node-enhancer/pulls) | 2 | [0](https://github.com/rundeck-plugins/attribute-match-node-enhancer/issues) | **2** |
-| [aws-s3-model-source](https://github.com/rundeck-plugins/aws-s3-model-source/pulls) | 3 | [0](https://github.com/rundeck-plugins/aws-s3-model-source/issues) | **3** |
+| [aws-s3-model-source](https://github.com/rundeck-plugins/aws-s3-model-source/pulls) | 3 | [0](https://github.com/rundeck-plugins/aws-s3-model-source/issues) | **2** |
 | [aws-s3-steps](https://github.com/rundeck-plugins/aws-s3-steps/pulls) | 1 | [0](https://github.com/rundeck-plugins/aws-s3-steps/issues) | **1** |
 | [rundeck-azure-plugin](https://github.com/rundeck-plugins/rundeck-azure-plugin/pulls) | 1 | [0](https://github.com/rundeck-plugins/rundeck-azure-plugin/issues) | 0 |
 | [rundeck-ec2-nodes-plugin](https://github.com/rundeck-plugins/rundeck-ec2-nodes-plugin/pulls) | 2 | [0](https://github.com/rundeck-plugins/rundeck-ec2-nodes-plugin/issues) | **2** |
@@ -22,13 +22,21 @@
 
 **Total Open PRs:** 46 across 14 repositories
 **Total Open Issues:** 12 across 6 repositories
-**PRs Needing Attention:** 43
+**PRs Needing Attention:** 42
 
 ---
 
 ## PRs Needing Attention
 
 PRs where community has most recent activity (comment or commit):
+
+- **aws-s3-model-source #69**: [RUN-0000] Update gradle minor/patch dependencies
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/aws-s3-model-source/pull/69
+
+- **aws-s3-model-source #68**: [RUN-0000] Update Gradle to v9.9.4
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/aws-s3-model-source/pull/68
 
 - **aws-s3-steps #36**: [RUN-0000] Update gradle/actions digest to e8fca55
   - Last activity: opened by @app/renovate
@@ -97,18 +105,6 @@ PRs where community has most recent activity (comment or commit):
 - **attribute-match-node-enhancer #71**: [RUN-0000] Update Gradle to v9.9.4
   - Last activity: opened by @app/renovate
   - Link: https://github.com/rundeck-plugins/attribute-match-node-enhancer/pull/71
-
-- **aws-s3-model-source #69**: [RUN-0000] Update gradle minor/patch dependencies
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/aws-s3-model-source/pull/69
-
-- **aws-s3-model-source #68**: [RUN-0000] Update Gradle to v9.9.4
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/aws-s3-model-source/pull/68
-
-- **aws-s3-model-source #63**: [RUN-5123] Migrate to AWS SDK for Java v2
-  - Last activity: reviewed by @ncofreortiz-hub
-  - Link: https://github.com/rundeck-plugins/aws-s3-model-source/pull/63
 
 - **rundeck-s3-log-plugin #98**: [RUN-5146] Restore S3-compatible log uploads
   - Last activity: reviewed by @elquimeras
