@@ -1,4 +1,4 @@
-# PR Report - 2026-12-26
+# PR Report - 2026-12-27
 
 ## Summary
 
@@ -18,11 +18,11 @@
 | [rundeck-ec2-nodes-plugin](https://github.com/rundeck-plugins/rundeck-ec2-nodes-plugin/pulls) | 2 | [0](https://github.com/rundeck-plugins/rundeck-ec2-nodes-plugin/issues) | **2** |
 | [rundeck-plugin-examples](https://github.com/rundeck-plugins/rundeck-plugin-examples/pulls) | 5 | [0](https://github.com/rundeck-plugins/rundeck-plugin-examples/issues) | **4** |
 | [salt-step](https://github.com/rundeck-plugins/salt-step/pulls) | 1 | [0](https://github.com/rundeck-plugins/salt-step/issues) | **1** |
-| [sshj-plugin](https://github.com/rundeck-plugins/sshj-plugin/pulls) | 3 | [0](https://github.com/rundeck-plugins/sshj-plugin/issues) | **3** |
+| [sshj-plugin](https://github.com/rundeck-plugins/sshj-plugin/pulls) | 4 | [0](https://github.com/rundeck-plugins/sshj-plugin/issues) | **4** |
 
-**Total Open PRs:** 46 across 14 repositories
+**Total Open PRs:** 47 across 14 repositories
 **Total Open Issues:** 12 across 6 repositories
-**PRs Needing Attention:** 42
+**PRs Needing Attention:** 43
 
 ---
 
@@ -30,17 +30,9 @@
 
 PRs where community has most recent activity (comment or commit):
 
-- **aws-s3-model-source #69**: [RUN-0000] Update gradle minor/patch dependencies
+- **sshj-plugin #206**: [RUN-0000] Update dependency axios to v1.23.0
   - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/aws-s3-model-source/pull/69
-
-- **aws-s3-model-source #68**: [RUN-0000] Update Gradle to v9.9.4
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/aws-s3-model-source/pull/68
-
-- **aws-s3-steps #36**: [RUN-0000] Update gradle/actions digest to e8fca55
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/aws-s3-steps/pull/36
+  - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/206
 
 - **sshj-plugin #205**: [RUN-0000] Update docker images (ci)
   - Last activity: opened by @app/renovate
@@ -53,6 +45,18 @@ PRs where community has most recent activity (comment or commit):
 - **sshj-plugin #191**: Cleanup ssh client connections on copy fails
   - Last activity: opened by @sideshowcecil
   - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/191
+
+- **aws-s3-model-source #69**: [RUN-0000] Update gradle minor/patch dependencies
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/aws-s3-model-source/pull/69
+
+- **aws-s3-model-source #68**: [RUN-0000] Update Gradle to v9.9.4
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/aws-s3-model-source/pull/68
+
+- **aws-s3-steps #36**: [RUN-0000] Update gradle/actions digest to e8fca55
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/aws-s3-steps/pull/36
 
 - **vault-storage #145**: [RUN-0000] Update gradle minor/patch dependencies
   - Last activity: opened by @app/renovate
