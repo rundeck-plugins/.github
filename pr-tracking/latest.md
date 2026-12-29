@@ -1,4 +1,4 @@
-# PR Report - 2026-12-28
+# PR Report - 2026-12-29
 
 ## Summary
 
@@ -9,7 +9,7 @@
 | [ansible-plugin](https://github.com/rundeck-plugins/ansible-plugin/pulls) | 0 | [1](https://github.com/rundeck-plugins/ansible-plugin/issues) | 0 |
 | [git-plugin](https://github.com/rundeck-plugins/git-plugin/pulls) | 1 | [1](https://github.com/rundeck-plugins/git-plugin/issues) | **1** |
 | [py-winrm-plugin](https://github.com/rundeck-plugins/py-winrm-plugin/pulls) | 3 | [1](https://github.com/rundeck-plugins/py-winrm-plugin/issues) | **3** |
-| [rundeck-s3-log-plugin](https://github.com/rundeck-plugins/rundeck-s3-log-plugin/pulls) | 1 | [1](https://github.com/rundeck-plugins/rundeck-s3-log-plugin/issues) | **1** |
+| [rundeck-s3-log-plugin](https://github.com/rundeck-plugins/rundeck-s3-log-plugin/pulls) | 1 | [1](https://github.com/rundeck-plugins/rundeck-s3-log-plugin/issues) | 0 |
 | [.github](https://github.com/rundeck-plugins/.github/pulls) | 1 | [0](https://github.com/rundeck-plugins/.github/issues) | 0 |
 | [attribute-match-node-enhancer](https://github.com/rundeck-plugins/attribute-match-node-enhancer/pulls) | 2 | [0](https://github.com/rundeck-plugins/attribute-match-node-enhancer/issues) | **2** |
 | [aws-s3-model-source](https://github.com/rundeck-plugins/aws-s3-model-source/pulls) | 3 | [0](https://github.com/rundeck-plugins/aws-s3-model-source/issues) | **2** |
@@ -22,13 +22,21 @@
 
 **Total Open PRs:** 47 across 14 repositories
 **Total Open Issues:** 12 across 6 repositories
-**PRs Needing Attention:** 43
+**PRs Needing Attention:** 42
 
 ---
 
 ## PRs Needing Attention
 
 PRs where community has most recent activity (comment or commit):
+
+- **aws-s3-model-source #69**: [RUN-0000] Update gradle minor/patch dependencies
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/aws-s3-model-source/pull/69
+
+- **aws-s3-model-source #68**: [RUN-0000] Update Gradle to v9.9.4
+  - Last activity: opened by @app/renovate
+  - Link: https://github.com/rundeck-plugins/aws-s3-model-source/pull/68
 
 - **sshj-plugin #206**: [RUN-0000] Update dependency axios to v1.23.0
   - Last activity: opened by @app/renovate
@@ -45,14 +53,6 @@ PRs where community has most recent activity (comment or commit):
 - **sshj-plugin #191**: Cleanup ssh client connections on copy fails
   - Last activity: opened by @sideshowcecil
   - Link: https://github.com/rundeck-plugins/sshj-plugin/pull/191
-
-- **aws-s3-model-source #69**: [RUN-0000] Update gradle minor/patch dependencies
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/aws-s3-model-source/pull/69
-
-- **aws-s3-model-source #68**: [RUN-0000] Update Gradle to v9.9.4
-  - Last activity: opened by @app/renovate
-  - Link: https://github.com/rundeck-plugins/aws-s3-model-source/pull/68
 
 - **aws-s3-steps #36**: [RUN-0000] Update gradle/actions digest to e8fca55
   - Last activity: opened by @app/renovate
@@ -109,10 +109,6 @@ PRs where community has most recent activity (comment or commit):
 - **attribute-match-node-enhancer #71**: [RUN-0000] Update Gradle to v9.9.4
   - Last activity: opened by @app/renovate
   - Link: https://github.com/rundeck-plugins/attribute-match-node-enhancer/pull/71
-
-- **rundeck-s3-log-plugin #98**: [RUN-5146] Restore S3-compatible log uploads
-  - Last activity: reviewed by @elquimeras
-  - Link: https://github.com/rundeck-plugins/rundeck-s3-log-plugin/pull/98
 
 - **rundeck-ec2-nodes-plugin #257**: [RUN-0000] Update gradle minor/patch dependencies
   - Last activity: opened by @app/renovate
